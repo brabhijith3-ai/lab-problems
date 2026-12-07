@@ -1,0 +1,6 @@
+{
+  "name": "ADA Visual Lab",
+  "description": "An Apple-quality interactive educational platform for engineering students to master Analysis and Design of Algorithms (ADA) Lab programs line-by-line.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
